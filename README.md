@@ -3,7 +3,7 @@
 <h3 align="center">Computer Science and Engineering Undergraduate</h3>
 
 <p align="center">
-  <img src="profile.jpg" alt="Coding Banner" width="900">
+  <img src="downloads/profile.jpg"width="100%">
 </p>
 
 ---
@@ -53,7 +53,7 @@ Hello! I'm Fathima Shifana S, a Computer Science and Engineering undergraduate w
 
 ## 🤝 Let's Connect
 
-<p align="center">
+<p>
   <a href="https://linkedin.com/in/Fathima Shifana S">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>

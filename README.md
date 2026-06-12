@@ -1,9 +1,7 @@
 <h1 align="center">Fathima Shifana S</h1>
-
 <h3 align="center">Computer Science and Engineering Undergraduate</h3>
-
 <p align="center">
-  <img src="downloads/profile.jpg"width="100%">
+  <img width="700" alt="image" src="https://github.com/user-attachments/assets/f489d19a-dd17-4704-b4b8-67756100699d" />
 </p>
 
 ---
@@ -31,22 +29,21 @@ Hello! I'm Fathima Shifana S, a Computer Science and Engineering undergraduate w
 
 ---
 
-## 🏆 Badges
+## 🏅 Badges
 
-<p align="center">
-  <img src="projectadmin.png" width="120">
+<p>
+  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/668ba1ee-f5dc-418a-a28f-aa358238ed6d" />
 </p>
+
 
 ---
 
-## 📊 GitHub Status
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fathimashifanas&show_icons=true" alt="GitHub Stats">
-</p>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimashifanas&theme=radical&layout=donut"/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathimashifanas&layout=compact" alt="Top Languages">
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fathimashifanas&theme=radical"/>
 </p>
 
 ---
@@ -54,7 +51,7 @@ Hello! I'm Fathima Shifana S, a Computer Science and Engineering undergraduate w
 ## 🤝 Let's Connect
 
 <p>
-  <a href="https://linkedin.com/in/Fathima Shifana S">
+  <a href="https://www.linkedin.com/in/fathima-shifana-s-4ab463333">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </p>
